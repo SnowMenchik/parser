@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.session
+*.session-*
+results.json
+results_*.json
+ok_debug_*.html
+.env
+config.json
